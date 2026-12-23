@@ -6,4 +6,4 @@ O repositório reúne exercícios de implementação de estruturas de dados. A a
 
 ## Licença
 
-Este projeto está disponível sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE).
+Este projeto foi desenvolvido exclusivamente para fins acadêmicos na UniRV.
